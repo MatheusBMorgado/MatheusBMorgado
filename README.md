@@ -2,7 +2,7 @@
 
 ###
 
-<h3 align="left">• 👨‍🎓 I will begin my studies in the Software Engineering course at UNA.<br><br>• 🖥️ I’m currently learning C.<br><br>• 📫 How to reach me mourgado@gmail.com</h3>
+<h3 align="left">• 👨‍🎓 I will begin my studies in the Software Engineering course at UNA.<br><br>• 🖥️ I’m currently learning C.<br><br>• 📫 How to reach me muorgado@gmail.com</h3>
 
 ###
 
